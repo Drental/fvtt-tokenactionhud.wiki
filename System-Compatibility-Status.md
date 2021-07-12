@@ -1,7 +1,8 @@
 # Known compatible with 0.8.x
 - dnd5e, pf2e, swade
 
-# Partially compatible (will work for some entities, won't break the game)
+# Partially compatible 
+(will work for some entities, won't break the game)
 - starfinder
 
 # Known incompatible with 0.8.x
