@@ -3,7 +3,7 @@
 
 # Partially compatible 
 (will work for some entities, won't break the game)
-- starfinder
+- starfinder, wfrp
 
 # Known incompatible with 0.8.x
 - lancer
